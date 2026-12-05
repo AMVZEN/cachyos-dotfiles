@@ -1,0 +1,22 @@
+total 172244
+drwxr-xr-x 2 amvzen amvzen      4096 دسمبر   1 18:46 .
+drwx------ 8 amvzen amvzen      4096 نومبر   3 16:36 ..
+-rwxr-xr-x 1 amvzen amvzen  13208456 نومبر   1 00:38 ani-cli-rs
+-rwxr-xr-x 1 amvzen amvzen   9131968 نومبر  26 17:07 cargo-xwin
+-rwx--x--x 1 amvzen amvzen 118547936 اکتوبر 17 00:47 duo
+-rwxr-xr-x 1 amvzen amvzen  31923056 اکتوبر 20 21:05 engram
+lrwxrwxrwx 1 amvzen amvzen        52 نومبر   1 00:43 kunai -> /home/amvzen/.local/share/kunai/versions/0.3.0/kunai
+-rwxr-xr-x 1 amvzen amvzen       974 نومبر  18 23:09 linuwux
+lrwxrwxrwx 1 amvzen amvzen        41 اکتوبر 22 18:46 luatools -> /home/amvzen/.local/opt/luatools/luatools
+-rwxr-xr-x 1 amvzen amvzen   1011304 اکتوبر 21 18:57 mako-cli
+-rwxr-xr-x 1 amvzen amvzen     23689 اکتوبر 21 18:40 mako-diagnostics
+-rwxr-xr-x 1 amvzen amvzen     22577 اکتوبر 21 18:40 mako-installer
+-rwxr-xr-x 1 amvzen amvzen     28046 اکتوبر 21 18:40 mako-launch
+-rwxr-xr-x 1 amvzen amvzen      1788 اکتوبر 13 16:14 mako-remote-play
+-rwxr-xr-x 1 amvzen amvzen    788864 اکتوبر 21 18:58 mako-shader-tool
+-rwxr-xr-x 1 amvzen amvzen   1622224 اکتوبر 21 18:57 mako-ui
+-rwxr-xr-x 1 amvzen amvzen     28098 اکتوبر 13 16:14 mako-vrr-lease
+lrwxrwxrwx 1 amvzen amvzen        30 اکتوبر  8 19:41 nyxuri -> /home/amvzen/Nyxuri/install.sh
+lrwxrwxrwx 1 amvzen amvzen        54 نومبر  14 20:26 opencode-unlimited -> /home/amvzen/OpenCode-Unlimited/bin/opencode-unlimited
+-rwxr-xr-x 1 amvzen amvzen        87 نومبر   2 23:32 pixelvoid
+lrwxrwxrwx 1 amvzen amvzen        80 اکتوبر 10 00:23 python3.14 -> /home/amvzen/.local/share/uv/python/cpython-3.14-linux-x86_64-gnu/bin/python3.14

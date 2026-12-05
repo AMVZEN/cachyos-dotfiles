@@ -1,0 +1,17 @@
+[Presets]
+lastLoadedOutputPreset=Kz_Duonic_UUDD_ZENS_preset_tweaked
+
+[StreamInputs]
+inputDevice=alsa_input.platform-snd_aloop.0.analog-stereo
+
+[StreamOutputs]
+mostUsedPresets=Kz_Duonic_UUDD_ZENS_preset_tweaked
+outputDevice=alsa_output.usb-Yichip_USB-Audio-1.0-00.analog-stereo
+plugins=equalizer#0,multiband_compressor#0,limiter#0
+usedPresets=Kz_Duonic_UUDD_ZENS_preset_tweaked:2
+visiblePage=pluginsPage
+visiblePlugin=equalizer#0
+
+[Window]
+height=1017
+width=942

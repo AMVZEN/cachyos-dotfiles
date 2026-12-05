@@ -1,0 +1,1 @@
+initrd=\initramfs-linux-cachyos.img root=UUID=06eb3e6b-a980-4a55-8bd8-15df94ecd4ee rw nowatchdog quiet splash clearcpuid=514

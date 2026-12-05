@@ -1,0 +1,13 @@
+[soe][MultibandCompressor#0]
+band0CompressorEnable=false
+band1AttackThreshold=-20
+band1AttackTime=7
+band1Ratio=3.5
+band1ReleaseTime=130
+band1SidechainHighcutFrequency=700
+band1SidechainLowcutFrequency=150
+band1SplitFrequency=1200
+band2CompressorEnable=false
+band2Enable=false
+band2SplitFrequency=5000
+band3Enable=false

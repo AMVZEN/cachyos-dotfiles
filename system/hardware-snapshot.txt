@@ -1,0 +1,17 @@
+Kernel: Linux AMVZEN-OS 7.3.5-2-cachyos #1 SMP PREEMPT_DYNAMIC Fri, 20 Nov 2026 07:37:39 +0000 x86_64 GNU/Linux
+CPU: AMD Ryzen 5 7500F 6-Core Processor
+GPU: 01:00.0 VGA compatible controller: NVIDIA Corporation AD107 [GeForce RTX 4060] (rev a1)
+RAM: 30Gi
+Disks:
+NAME          SIZE FSTYPE MOUNTPOINTS
+sda           2.7T        
+├─sda1          1T ntfs   /mnt/Games
+└─sda2        1.7T ntfs   /mnt/Games2
+zram0        30.7G swap   [SWAP]
+nvme0n1     476.9G        
+├─nvme0n1p1    16M        
+├─nvme0n1p2 144.5G ntfs   
+├─nvme0n1p3   854M ntfs   
+├─nvme0n1p4   583M vfat   
+├─nvme0n1p5     2G vfat   /boot
+└─nvme0n1p6   329G ext4   /

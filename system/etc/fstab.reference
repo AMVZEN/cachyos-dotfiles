@@ -1,0 +1,14 @@
+# /etc/fstab: static file system information.
+#
+# Use 'blkid' to print the universally unique identifier for a device; this may
+# be used with UUID= as a more robust way to name devices that works even if
+# disks are added and removed. See fstab(5).
+#
+# <file system>             <mount point>  <type>  <options>  <dump>  <pass>
+UUID=DCBE-B50F                            /boot          vfat    defaults,umask=0077 0 2
+UUID=06eb3e6b-a980-4a55-8bd8-15df94ecd4ee /              ext4    defaults,noatime 0 1
+tmpfs                                     /tmp           tmpfs   defaults,noatime,mode=1777 0 0
+
+# NTFS data partitions on sda (added 2026-10-08) - force: volumes flagged dirty by Windows Fast Startup
+UUID=186C40E66C40C06C  /mnt/Games   ntfs3  defaults,force,uid=1000,gid=1000,nofail  0 0
+UUID=7ADE5C94DE5C4B11  /mnt/Games2  ntfs3  defaults,force,uid=1000,gid=1000,nofail  0 0

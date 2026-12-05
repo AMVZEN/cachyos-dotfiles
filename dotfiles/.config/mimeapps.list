@@ -1,0 +1,10 @@
+[Default Applications]
+x-scheme-handler/openchamber=openchamber.desktop
+inode/directory=org.gnome.Nautilus.desktop
+x-scheme-handler/nymvpn=nym-vpn-app-handler.desktop
+x-scheme-handler/antigravity=antigravity.desktop
+x-scheme-handler/metrolist-auth=com.metrolist.desktop.discord-auth.desktop
+
+[Added Associations]
+x-scheme-handler/openchamber=openchamber.desktop;
+x-scheme-handler/antigravity=antigravity.desktop;
