@@ -9,5 +9,8 @@ alias ls='ls --color=auto'
 alias grep='grep --color=auto'
 PS1='[\u@\h \W]\$ '
 
-# SLSsteam: Add wrapper to PATH
-export PATH="$HOME/.local/share/SLSsteam/path:$PATH"
+# SLSsteam: Add wrapper to PATH (deduplicated)
+case ":$PATH:" in
+    *":$HOME/.local/share/SLSsteam/path:"*) ;;
+    *) export PATH="$HOME/.local/share/SLSsteam/path:$PATH" ;;
+esac

@@ -155,7 +155,6 @@
 
 .navigation-sidebar row:active {
     background-color: #344972;
-    background-color: color-mix(in srgb, #344972 90%, #a3b8e8);
 }
 
 .navigation-sidebar row:active label {
@@ -221,7 +220,6 @@ switch slider {
 
 switch:hover {
     background-color: #32353c;
-    background-color: color-mix(in srgb, #32353c 92%, #e1e2eb);
 }
 
 switch:hover slider {

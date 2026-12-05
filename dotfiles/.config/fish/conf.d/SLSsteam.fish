@@ -1,1 +1,1 @@
-export PATH="/home/amvzen/.local/share/SLSsteam/path:$PATH"
+fish_add_path -p "$HOME/.local/share/SLSsteam/path"

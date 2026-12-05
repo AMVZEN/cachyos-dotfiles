@@ -158,7 +158,8 @@ window-rule {
     match app-id=r#"^(vivaldi.*|opera.*|thorium.*|floorp.*|waterfox.*|librewolf.*)$"#
     match app-id=r#"^(org\.gnome\.Epiphany.*|epiphany|falkon.*|nyxt.*|qutebrowser.*|ladybird.*|midori.*|tor-browser.*)$"#
 
-    variable-refresh-rate true
+    // Disabled: current monitor (Dell U2414H) does not support VRR.
+    // variable-refresh-rate true
 }
 
 
@@ -240,7 +241,8 @@ window-rule {
     // 执行属性设定 (Execution Directives)
     // -------------------------------------------------------------------------
     // 激活底层 DRM 的可变刷新率支持 (仅在 output 设置 on-demand=true 时生效)
-    variable-refresh-rate true
+    // Disabled: current monitor (Dell U2414H) does not support VRR.
+    // variable-refresh-rate true
 
     // 强制不透明度为 1.0，关闭半透明与背景模糊计算开销，释放显存带宽
     opacity 1.0

@@ -7,7 +7,7 @@ echo "[+] Syncing live dotfiles, packages, and system snapshots into $REPO_DIR..
 
 cp -a "$HOME/.bashrc" "$HOME/.zshrc" "$REPO_DIR/dotfiles/"
 
-for d in niri noctalia kitty alacritty fish fastfetch btop qt5ct qt6ct fcitx5 zed pipewire xdg-desktop-portal MangoHud vkBasalt mpv easyeffects jamesdsp; do
+for d in niri noctalia kitty alacritty fish fastfetch btop qt5ct qt6ct fcitx5 zed pipewire xdg-desktop-portal MangoHud vkBasalt mpv easyeffects jamesdsp autostart; do
     if [ -d "$HOME/.config/$d" ]; then
         rm -rf "$REPO_DIR/dotfiles/.config/$d"
         cp -a "$HOME/.config/$d" "$REPO_DIR/dotfiles/.config/"
